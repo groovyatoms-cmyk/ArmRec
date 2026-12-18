@@ -2,12 +2,28 @@ import enTranslations from "./locales/en.json";
 import esTranslations from "./locales/es.json";
 import frTranslations from "./locales/fr.json";
 import ukTranslations from "./locales/uk.json";
+import deTranslations from "./locales/de.json";
+import ptTranslations from "./locales/pt.json";
+import itTranslations from "./locales/it.json";
+import jaTranslations from "./locales/ja.json";
+import zhTranslations from "./locales/zh.json";
+import ruTranslations from "./locales/ru.json";
+import hiTranslations from "./locales/hi.json";
+import bnTranslations from "./locales/bn.json";
 
 export const languages = {
   en: "English",
   es: "Español",
   fr: "Français",
   uk: "Українська",
+  de: "Deutsch",
+  pt: "Português",
+  it: "Italiano",
+  ja: "日本語",
+  zh: "简体中文",
+  ru: "Русский",
+  hi: "हिन्दी",
+  bn: "বাংলা",
 } as const;
 
 export type Language = keyof typeof languages;
@@ -19,6 +35,14 @@ export const ui = {
   es: esTranslations,
   fr: frTranslations,
   uk: ukTranslations,
+  de: deTranslations,
+  pt: ptTranslations,
+  it: itTranslations,
+  ja: jaTranslations,
+  zh: zhTranslations,
+  ru: ruTranslations,
+  hi: hiTranslations,
+  bn: bnTranslations,
 } as const;
 
 export function getLangFromUrl(url: URL): Language {

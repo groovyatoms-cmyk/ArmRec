@@ -1,0 +1,120 @@
+{
+  "site": {
+    "titleSuffix": "Betaflight 运动相机 OSD 与控制 (DJI, GoPro)",
+    "description": "连接 Betaflight 与 DJI Osmo、DJI Action 和 GoPro 相机的 ESP32-S3 / ESP32-C3 固件 - 在 FPV OSD 上实时显示相机状态,用遥控器开关控制录像、拍照和模式。",
+    "docsTitleSuffix": "ArmRec 文档"
+  },
+  "nav": {
+    "home": "首页",
+    "flasher": "刷写",
+    "configure": "配置",
+    "docs": "文档",
+    "links": "链接",
+    "toggleMenu": "切换菜单"
+  },
+  "hero": {
+    "by": "作者",
+    "eyebrow": "Betaflight ⇄ DJI / GoPro 桥接器",
+    "line1": "解锁。",
+    "line2": "录像。",
+    "line3": "起飞。",
+    "slogan": "相机与眼镜对话,遥控器与相机对话。",
+    "subtitle": "一个小巧的 ESP32 桥接器,连接 Betaflight 与你的 DJI 或 GoPro 相机。在眼镜中实时查看相机状态,并用遥控器开关触发录像、拍照和模式切换。",
+    "flash": "刷写 ArmRec",
+    "docs": "浏览文档",
+    "source": "在 GitHub 查看"
+  },
+  "flow": {
+    "title": "工作原理",
+    "subtitle": "一块小板子,连接飞控与相机。",
+    "steps": [
+      {
+        "tag": "MSP",
+        "name": "监听 Betaflight",
+        "detail": "ArmRec 通过 MSP 从飞控读取解锁状态和 AUX 开关。"
+      },
+      {
+        "tag": "BLE",
+        "name": "与相机通信",
+        "detail": "通过蓝牙连接 DJI 或 GoPro,并发送录像、拍照和模式命令。"
+      },
+      {
+        "tag": "OSD",
+        "name": "绘制到眼镜",
+        "detail": "录像状态、电量、存储卡空间和计时器实时显示在 OSD 上。"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "实际效果",
+    "subtitle": "来自工作台和眼镜的真实画面",
+    "items": [
+      {
+        "label": "解锁即录像",
+        "caption": "解锁的瞬间开始录像,无需额外按键。"
+      },
+      {
+        "label": "眼镜中的 OSD",
+        "caption": "相机状态实时显示在你注视的位置。"
+      },
+      {
+        "label": "网页界面",
+        "caption": "通过简洁的浏览器界面配置一切。"
+      }
+    ]
+  },
+  "compat": {
+    "title": "兼容你的相机",
+    "subtitle": "三种无线后端,一个桥接器。"
+  },
+  "requirements": {
+    "title": "你需要的装备",
+    "subtitle": "三样东西即可起飞",
+    "items": [
+      {
+        "name": "二选一的开发板",
+        "detail": "Waveshare ESP32-S3-Zero (4 MB 闪存,2 MB PSRAM,原生 USB) 或 ESP32-C3 Super Mini (4 MB 闪存,USB-Serial/JTAG)。"
+      },
+      {
+        "name": "Betaflight 2025.12 或更新",
+        "detail": "运行 Betaflight 25.12+ 的飞控。通过 MSP 与桥接器通信,OSD 元素显示相机状态。"
+      },
+      {
+        "name": "受支持的运动相机",
+        "detail": "DJI Osmo / Action,或 GoPro HERO9 及更新机型。请见上方兼容列表。"
+      }
+    ]
+  },
+  "flash": {
+    "pageTitle": "刷写器",
+    "heading": "网页刷写器",
+    "subtitle": "直接在浏览器中刷写你的 ArmRec 开发板。"
+  },
+  "cta": {
+    "title": "准备好起飞了吗?",
+    "body": "几次点击即可在浏览器中刷写固件。无需应用,无需驱动。"
+  },
+  "footer": {
+    "tagline": "为 FPV 飞手打造的开源固件。"
+  },
+  "notFound": {
+    "pageTitle": "404 - 信号丢失",
+    "heading": "这个页面飞出了信号范围",
+    "message": "你要找的页面从未存在,或在两次拍摄之间被删除了。让我们回到飞行线。",
+    "home": "返回首页",
+    "docs": "阅读文档"
+  },
+  "docs": {
+    "sidebar": "文档",
+    "menuButton": "文档",
+    "previous": "上一页",
+    "next": "下一页"
+  },
+  "admonition": {
+    "note": "注意",
+    "info": "信息",
+    "tip": "提示",
+    "warning": "警告",
+    "danger": "危险"
+  }
+}

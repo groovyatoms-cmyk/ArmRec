@@ -1,0 +1,120 @@
+{
+  "site": {
+    "titleSuffix": "Betaflight-Action-Cam-OSD & Steuerung (DJI, GoPro)",
+    "description": "ESP32-S3-/ESP32-C3-Firmware, die Betaflight mit DJI Osmo, DJI Action und GoPro verbindet - Kamerastatus live im FPV-OSD, RC-Schalter für Aufnahme, Foto und Modus.",
+    "docsTitleSuffix": "ArmRec-Doku"
+  },
+  "nav": {
+    "home": "Start",
+    "flasher": "Flashen",
+    "configure": "Konfigurieren",
+    "docs": "Doku",
+    "links": "Links",
+    "toggleMenu": "Menü umschalten"
+  },
+  "hero": {
+    "by": "von",
+    "eyebrow": "Betaflight ⇄ DJI / GoPro Brücke",
+    "line1": "Armen.",
+    "line2": "Aufnehmen.",
+    "line3": "Fliegen.",
+    "slogan": "Deine Kamera spricht mit deiner Brille. Dein Funk spricht mit deiner Kamera.",
+    "subtitle": "Eine winzige ESP32-Brücke zwischen Betaflight und deiner DJI- oder GoPro-Kamera. Sieh den Kamerastatus live in der Brille und löse Aufnahme, Foto und Moduswechsel per Schalter an deiner Fernsteuerung aus.",
+    "flash": "ArmRec flashen",
+    "docs": "Doku entdecken",
+    "source": "Auf GitHub ansehen"
+  },
+  "flow": {
+    "title": "So fliegt es",
+    "subtitle": "Ein kleines Board sitzt zwischen Flugcontroller und Kamera.",
+    "steps": [
+      {
+        "tag": "MSP",
+        "name": "Hört auf Betaflight",
+        "detail": "ArmRec liest Arm-Status und AUX-Schalter per MSP vom Flugcontroller."
+      },
+      {
+        "tag": "BLE",
+        "name": "Spricht mit der Kamera",
+        "detail": "Es verbindet sich per Bluetooth mit DJI oder GoPro und sendet Aufnahme-, Foto- und Modusbefehle."
+      },
+      {
+        "tag": "OSD",
+        "name": "Zeichnet in deine Brille",
+        "detail": "Aufnahmestatus, Akku, Speicherplatz und Timer erscheinen live im OSD."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Live ansehen",
+    "subtitle": "Echtes Material von der Werkbank und aus der Brille",
+    "items": [
+      {
+        "label": "Arm = Aufnahme",
+        "caption": "Die Aufnahme startet beim Armen - ohne zusätzlichen Tastendruck."
+      },
+      {
+        "label": "OSD in der Brille",
+        "caption": "Der Kamerastatus live genau dort, wo du hinschaust."
+      },
+      {
+        "label": "Web-Oberfläche",
+        "caption": "Alles bequem über eine saubere Browser-Oberfläche einstellen."
+      }
+    ]
+  },
+  "compat": {
+    "title": "Funktioniert mit deiner Kamera",
+    "subtitle": "Drei Funk-Backends, eine Brücke."
+  },
+  "requirements": {
+    "title": "Dein Flug-Kit",
+    "subtitle": "Drei Teile und du bist in der Luft",
+    "items": [
+      {
+        "name": "Eines von zwei Boards",
+        "detail": "Waveshare ESP32-S3-Zero (4 MB Flash, 2 MB PSRAM, natives USB) oder ESP32-C3 Super Mini (4 MB Flash, USB-Serial/JTAG)."
+      },
+      {
+        "name": "Betaflight 2025.12 oder neuer",
+        "detail": "Flugcontroller mit Betaflight 25.12+. Spricht per MSP mit der Brücke; OSD-Elemente zeigen den Kamerastatus."
+      },
+      {
+        "name": "Eine unterstützte Action-Kamera",
+        "detail": "Eine DJI Osmo / Action oder eine GoPro HERO9 oder neuer. Siehe Kompatibilitätsliste oben."
+      }
+    ]
+  },
+  "flash": {
+    "pageTitle": "Flasher",
+    "heading": "Web-Flasher",
+    "subtitle": "Flashe dein ArmRec-Board direkt im Browser."
+  },
+  "cta": {
+    "title": "Bereit zum Abheben?",
+    "body": "Flashe die Firmware in wenigen Klicks aus dem Browser. Keine App, keine Treiber."
+  },
+  "footer": {
+    "tagline": "Open-Source-Firmware für FPV-Piloten."
+  },
+  "notFound": {
+    "pageTitle": "404 - Signal verloren",
+    "heading": "Diese Seite ist außer Reichweite geflogen",
+    "message": "Die gesuchte Seite gab es nie oder sie wurde zwischen zwei Takes gelöscht. Zurück zur Flightline.",
+    "home": "Zur Startseite",
+    "docs": "Doku lesen"
+  },
+  "docs": {
+    "sidebar": "Dokumentation",
+    "menuButton": "Doku",
+    "previous": "Zurück",
+    "next": "Weiter"
+  },
+  "admonition": {
+    "note": "Hinweis",
+    "info": "Info",
+    "tip": "Tipp",
+    "warning": "Warnung",
+    "danger": "Gefahr"
+  }
+}

@@ -3,7 +3,7 @@
 // redirect visitors to the best matching locale (/en/, /es/, /fr/, /uk/).
 export const prerender = false;
 
-const available = ["en", "es", "fr", "uk"];
+const available = ["en", "es", "fr", "uk", "de", "pt", "it", "ja", "zh", "ru", "hi", "bn"];
 
 const acceptLanguage = Astro.request.headers.get("accept-language") || "";
 const preferred = acceptLanguage

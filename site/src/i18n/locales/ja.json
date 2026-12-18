@@ -1,0 +1,120 @@
+{
+  "site": {
+    "titleSuffix": "Betaflight アクションカメラ OSD・制御 (DJI, GoPro)",
+    "description": "Betaflight と DJI Osmo / DJI Action / GoPro をつなぐ ESP32-S3 / ESP32-C3 ファームウェア。FPV OSD にカメラ状態をライブ表示し、送信機のスイッチで録画・撮影・モード切替ができます。",
+    "docsTitleSuffix": "ArmRec ドキュメント"
+  },
+  "nav": {
+    "home": "ホーム",
+    "flasher": "書き込み",
+    "configure": "設定",
+    "docs": "ドキュメント",
+    "links": "リンク",
+    "toggleMenu": "メニュー切替"
+  },
+  "hero": {
+    "by": "作者",
+    "eyebrow": "Betaflight ⇄ DJI / GoPro ブリッジ",
+    "line1": "アーム。",
+    "line2": "録画。",
+    "line3": "飛行。",
+    "slogan": "カメラはゴーグルと、送信機はカメラと話す。",
+    "subtitle": "Betaflight と DJI / GoPro カメラをつなぐ小さな ESP32 ブリッジ。ゴーグルにカメラ状態をライブ表示し、送信機のスイッチで録画・撮影・モード切替を操作できます。",
+    "flash": "ArmRec を書き込む",
+    "docs": "ドキュメントを見る",
+    "source": "GitHub で見る"
+  },
+  "flow": {
+    "title": "しくみ",
+    "subtitle": "フライトコントローラーとカメラの間に小さな基板を置くだけ。",
+    "steps": [
+      {
+        "tag": "MSP",
+        "name": "Betaflight を監視",
+        "detail": "ArmRec は MSP でフライトコントローラーからアーム状態と AUX スイッチを読み取ります。"
+      },
+      {
+        "tag": "BLE",
+        "name": "カメラと通信",
+        "detail": "Bluetooth で DJI / GoPro に接続し、録画・撮影・モードのコマンドを送ります。"
+      },
+      {
+        "tag": "OSD",
+        "name": "ゴーグルに表示",
+        "detail": "録画状態、バッテリー、カード残量、タイマーが OSD にライブ表示されます。"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "動作を見る",
+    "subtitle": "実機とゴーグルの実映像",
+    "items": [
+      {
+        "label": "アームで録画",
+        "caption": "アームした瞬間に録画開始。余計なボタン操作は不要です。"
+      },
+      {
+        "label": "ゴーグルの OSD",
+        "caption": "視線の先にカメラ状態をライブ表示します。"
+      },
+      {
+        "label": "Web UI",
+        "caption": "すっきりしたブラウザ画面からすべて設定できます。"
+      }
+    ]
+  },
+  "compat": {
+    "title": "お使いのカメラに対応",
+    "subtitle": "3 つの無線バックエンド、1 つのブリッジ。"
+  },
+  "requirements": {
+    "title": "必要なもの",
+    "subtitle": "3 つ揃えば飛べます",
+    "items": [
+      {
+        "name": "2 種類の基板のどちらか",
+        "detail": "Waveshare ESP32-S3-Zero (4 MB フラッシュ、2 MB PSRAM、ネイティブ USB) または ESP32-C3 Super Mini (4 MB フラッシュ、USB-Serial/JTAG)。"
+      },
+      {
+        "name": "Betaflight 2025.12 以降",
+        "detail": "Betaflight 25.12+ のフライトコントローラー。MSP でブリッジと通信し、OSD 要素にカメラ状態を表示します。"
+      },
+      {
+        "name": "対応アクションカメラ",
+        "detail": "DJI Osmo / Action、または GoPro HERO9 以降。上の対応表をご覧ください。"
+      }
+    ]
+  },
+  "flash": {
+    "pageTitle": "フラッシャー",
+    "heading": "Web フラッシャー",
+    "subtitle": "ブラウザから直接 ArmRec 基板に書き込みます。"
+  },
+  "cta": {
+    "title": "離陸の準備はできましたか?",
+    "body": "ブラウザから数クリックでファームウェアを書き込めます。アプリもドライバーも不要です。"
+  },
+  "footer": {
+    "tagline": "FPV パイロットのためのオープンソースファームウェア。"
+  },
+  "notFound": {
+    "pageTitle": "404 - 信号途絶",
+    "heading": "このページは圏外に飛んでいきました",
+    "message": "お探しのページは存在しないか、撮影の合間に削除されました。フライトラインに戻りましょう。",
+    "home": "ホームに戻る",
+    "docs": "ドキュメントを読む"
+  },
+  "docs": {
+    "sidebar": "ドキュメント",
+    "menuButton": "ドキュメント",
+    "previous": "前へ",
+    "next": "次へ"
+  },
+  "admonition": {
+    "note": "メモ",
+    "info": "情報",
+    "tip": "ヒント",
+    "warning": "警告",
+    "danger": "危険"
+  }
+}

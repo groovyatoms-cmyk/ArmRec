@@ -10,10 +10,16 @@ export function docSlug(id: string): string {
   return id.split("/").slice(1).join("/");
 }
 
+/** Locales without translated docs show the English docs. */
+export function docsSourceLang(lang: string, all: DocEntry[]): string {
+  return all.some((d) => docLang(d.id) === lang) ? lang : "en";
+}
+
 export async function getSortedDocs(lang: string): Promise<DocEntry[]> {
   const docs = await getCollection("docs");
+  const source = docsSourceLang(lang, docs);
   return docs
-    .filter((d) => docLang(d.id) === lang)
+    .filter((d) => docLang(d.id) === source)
     .sort((a, b) => a.data.order - b.data.order);
 }
 

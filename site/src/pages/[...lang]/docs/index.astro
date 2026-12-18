@@ -2,8 +2,9 @@
 import { getCollection, render } from "astro:content";
 import DocsLayout from "../../../layouts/DocsLayout.astro";
 import { docLang } from "../../../lib/docs";
+import { languages } from "../../../i18n";
 
-// Only build a docs home for locales that actually have translated docs.
+// Locales without translated docs fall back to the English docs.
 export async function getStaticPaths() {
   const all = await getCollection("docs");
   const byLang = new Map();
@@ -12,7 +13,8 @@ export async function getStaticPaths() {
     if (!byLang.has(lang)) byLang.set(lang, []);
     byLang.get(lang).push(d);
   }
-  return [...byLang.entries()].map(([lang, docs]) => {
+  return Object.keys(languages).map((lang) => {
+    const docs = byLang.get(lang) ?? byLang.get("en");
     const entry = docs.sort((a, b) => a.data.order - b.data.order)[0];
     return { params: { lang }, props: { entry } };
   });

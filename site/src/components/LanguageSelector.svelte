@@ -57,7 +57,7 @@
     <!-- svelte-ignore a11y-click-events-have-key-events -->
     <!-- svelte-ignore a11y-no-static-element-interactions -->
     <div
-      class="absolute right-0 mt-1 w-40 bg-[rgb(var(--color-bg))] border border-[rgb(var(--color-border))] rounded-lg shadow-lg z-20"
+      class="absolute right-0 mt-1 w-48 max-h-80 overflow-y-auto bg-[rgb(var(--color-bg))] border border-[rgb(var(--color-border))] rounded-lg shadow-lg z-20"
       on:click={() => (showDropdown = false)}
     >
       {#each Object.entries(languages) as [langCode, langName]}

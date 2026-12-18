@@ -1,0 +1,120 @@
+{
+  "site": {
+    "titleSuffix": "OSD e controle de câmeras de ação com Betaflight (DJI, GoPro)",
+    "description": "Firmware ESP32-S3 / ESP32-C3 que liga o Betaflight às câmeras DJI Osmo, DJI Action e GoPro - estado da câmera ao vivo no OSD FPV, switches do rádio para gravar, foto e modo.",
+    "docsTitleSuffix": "Docs do ArmRec"
+  },
+  "nav": {
+    "home": "Início",
+    "flasher": "Gravar firmware",
+    "configure": "Configurar",
+    "docs": "Docs",
+    "links": "Links",
+    "toggleMenu": "Alternar menu"
+  },
+  "hero": {
+    "by": "por",
+    "eyebrow": "Ponte Betaflight ⇄ DJI / GoPro",
+    "line1": "Arme.",
+    "line2": "Grave.",
+    "line3": "Voe.",
+    "slogan": "Sua câmera fala com seus óculos. Seu rádio fala com sua câmera.",
+    "subtitle": "Uma pequena ponte ESP32 entre o Betaflight e sua câmera DJI ou GoPro. Veja o estado da câmera ao vivo nos óculos e acione gravação, foto e troca de modo pelos switches do seu rádio.",
+    "flash": "Gravar o ArmRec",
+    "docs": "Explorar a documentação",
+    "source": "Ver no GitHub"
+  },
+  "flow": {
+    "title": "Como ele voa",
+    "subtitle": "Uma placa pequena entre o controlador de voo e a câmera.",
+    "steps": [
+      {
+        "tag": "MSP",
+        "name": "Escuta o Betaflight",
+        "detail": "O ArmRec lê o estado de armar e os switches AUX do controlador de voo via MSP."
+      },
+      {
+        "tag": "BLE",
+        "name": "Fala com a câmera",
+        "detail": "Conecta à sua DJI ou GoPro por Bluetooth e envia comandos de gravação, foto e modo."
+      },
+      {
+        "tag": "OSD",
+        "name": "Desenha nos óculos",
+        "detail": "Estado de gravação, bateria, espaço no cartão e timers aparecem ao vivo no OSD."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Veja funcionando",
+    "subtitle": "Imagens reais da bancada e dos óculos",
+    "items": [
+      {
+        "label": "Armar para gravar",
+        "caption": "A gravação começa assim que você arma, sem apertar nada a mais."
+      },
+      {
+        "label": "OSD nos óculos",
+        "caption": "Estado da câmera ao vivo bem onde você está olhando."
+      },
+      {
+        "label": "Interface web",
+        "caption": "Configure tudo por uma interface limpa no navegador."
+      }
+    ]
+  },
+  "compat": {
+    "title": "Funciona com a sua câmera",
+    "subtitle": "Três backends sem fio, uma ponte."
+  },
+  "requirements": {
+    "title": "Seu kit de voo",
+    "subtitle": "Três peças e você está no ar",
+    "items": [
+      {
+        "name": "Uma de duas placas",
+        "detail": "Waveshare ESP32-S3-Zero (4 MB de flash, 2 MB de PSRAM, USB nativo) ou ESP32-C3 Super Mini (4 MB de flash, USB-Serial/JTAG)."
+      },
+      {
+        "name": "Betaflight 2025.12 ou mais novo",
+        "detail": "Controlador de voo com Betaflight 25.12+. Fala com a ponte via MSP; elementos do OSD mostram o estado da câmera."
+      },
+      {
+        "name": "Uma câmera de ação compatível",
+        "detail": "Uma DJI Osmo / Action ou GoPro HERO9 ou mais nova. Veja a lista de compatibilidade acima."
+      }
+    ]
+  },
+  "flash": {
+    "pageTitle": "Gravador",
+    "heading": "Gravador web",
+    "subtitle": "Grave a sua placa ArmRec direto do navegador."
+  },
+  "cta": {
+    "title": "Pronto para decolar?",
+    "body": "Grave o firmware pelo navegador em poucos cliques. Sem app, sem drivers."
+  },
+  "footer": {
+    "tagline": "Firmware de código aberto para pilotos FPV."
+  },
+  "notFound": {
+    "pageTitle": "404 - Sinal perdido",
+    "heading": "Esta página saiu do alcance",
+    "message": "A página que você procura nunca existiu ou foi apagada entre as tomadas. Vamos voltar à linha de voo.",
+    "home": "Voltar ao início",
+    "docs": "Ler a documentação"
+  },
+  "docs": {
+    "sidebar": "Documentação",
+    "menuButton": "Docs",
+    "previous": "Anterior",
+    "next": "Próximo"
+  },
+  "admonition": {
+    "note": "Nota",
+    "info": "Info",
+    "tip": "Dica",
+    "warning": "Aviso",
+    "danger": "Perigo"
+  }
+}

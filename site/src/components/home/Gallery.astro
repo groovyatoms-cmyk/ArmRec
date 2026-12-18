@@ -19,18 +19,18 @@ const items = d<{ label: string; caption: string }[]>("gallery.items");
 const slots = media.map((m, i) => ({ ...m, ...items[i] }));
 ---
 
-<section class="px-6 pt-8 pb-4" id="gallery">
-  <div class="max-w-7xl mx-auto">
-    <h2 class="text-3xl font-bold text-center">{t("gallery.title")}</h2>
-    <p class="mt-2 text-center text-[rgb(var(--color-text-muted))]">
-      {t("gallery.subtitle")}
-    </p>
-
-    <div class="mt-8 grid gap-6 md:grid-cols-3">
+<section class="fx-section" id="gallery">
+  <header class="fx-sec-head">
+    <span class="fx-kicker">02</span>
+    <h2>{t("gallery.title")}</h2>
+    <p>{t("gallery.subtitle")}</p>
+  </header>
+  <div>
+    <div class="fx-bento">
       {
         slots.map((s) => (
-          <figure>
-            <div class="group relative aspect-video rounded-2xl border border-[rgb(var(--color-border))] bg-[rgb(var(--color-secondary))] overflow-hidden">
+          <figure class="fx-bento-cell">
+            <div class="fx-frame">
               {s.type === "video" ? (
                 <video
                   class="w-full h-full object-cover"

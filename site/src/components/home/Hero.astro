@@ -7,60 +7,68 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
 
-<section class="px-6 pt-12 pb-4 md:pt-18 md:pb-4">
-  <div class="max-w-4xl mx-auto text-center">
-    <Icon
-      name="aperture"
-      class="mx-auto h-16 w-16 md:h-24 md:w-24 mb-6 text-[rgb(var(--color-primary))]"
-    />
-    <h1 class="text-5xl md:text-7xl font-bold tracking-tight">
-      <span class="text-[rgb(var(--color-primary))]">Shutter</span><span
-        class="text-[rgb(var(--color-text))]">Bridge</span
-      >
+<section class="fx-hero">
+  <div class="fx-hero-copy">
+    <span class="fx-eyebrow reveal"><i></i>{t("hero.eyebrow")}</span>
+    <h1 class="fx-display reveal">
+      <span>{t("hero.line1")}</span>
+      <span class="fx-outline">{t("hero.line2")}</span>
+      <span class="fx-gradient-text">{t("hero.line3")}</span>
     </h1>
-    <p class="italic text-[rgb(var(--color-text-muted))]">
-      {t("hero.by")} <a
-        href="https://yarosfpv.com"
-        target="_blank"
-        class="text-[rgb(var(--color-primary))] hover:underline">YarosFPV</a
-      >
-    </p>
-
-    <p class="mt-5 text-xl md:text-2xl font-medium">
-      {t("hero.slogan")}
-    </p>
-
-    <p
-      class="mt-4 text-base md:text-lg text-[rgb(var(--color-text-muted))] max-w-2xl mx-auto"
-    >
-      {t("hero.subtitle")}
-    </p>
-
-    <div
-      class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3"
-    >
-      <a
-        href={getLocalizedUrl(lang, "/flash")}
-        class="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-white bg-[rgb(var(--color-primary))] hover:bg-[rgb(var(--color-primary-hover))] transition-colors no-underline"
-      >
-        <Icon name="mdi:flash" class="w-5 h-5" />
-        {t("hero.flash")}
+    <p class="fx-lead reveal">{t("hero.slogan")}</p>
+    <p class="fx-sub reveal">{t("hero.subtitle")}</p>
+    <div class="fx-cta-row reveal">
+      <a href={getLocalizedUrl(lang, "/flash")} class="fx-btn fx-btn-primary">
+        <Icon name="mdi:flash" class="w-5 h-5" />{t("hero.flash")}
       </a>
-      <a
-        href={getLocalizedUrl(lang, "/docs")}
-        class="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold border border-[rgb(var(--color-border))] hover:bg-[rgb(var(--color-secondary))] transition-colors no-underline text-[rgb(var(--color-text))]"
-      >
-        <Icon name="mdi:book-open-variant" class="w-5 h-5" />
-        {t("hero.docs")}
+      <a href={getLocalizedUrl(lang, "/docs")} class="fx-btn fx-btn-ghost">
+        <Icon name="mdi:book-open-variant" class="w-5 h-5" />{t("hero.docs")}
       </a>
-      <a
-        href={GITHUB_URL}
-        target="_blank"
-        class="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold border border-[rgb(var(--color-border))] hover:bg-[rgb(var(--color-secondary))] transition-colors no-underline text-[rgb(var(--color-text))]"
-      >
-        <Icon name="mdi:github" class="w-5 h-5" />
-        {t("hero.source")}
+      <a href={GITHUB_URL} target="_blank" class="fx-btn fx-btn-ghost">
+        <Icon name="mdi:github" class="w-5 h-5" />{t("hero.source")}
       </a>
+    </div>
+    <p class="fx-by reveal">
+      {t("hero.by")}
+      <a href="https://www.manmadecinematics.com" target="_blank">Soumitro Haldar</a>
+    </p>
+  </div>
+
+  <div class="fx-scene reveal" aria-hidden="true">
+    <svg viewBox="0 0 520 440" class="fx-scene-svg">
+      <defs>
+        <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="rgb(var(--glow-a))"/><stop offset="1" stop-color="rgb(var(--glow-b))"/></linearGradient>
+      </defs>
+      <path id="p1" d="M110 90 C 220 90, 200 220, 260 220" class="fx-wire"/>
+      <path id="p2" d="M260 220 C 330 220, 330 330, 410 330" class="fx-wire"/>
+      <path id="p3" d="M260 220 C 200 300, 150 340, 110 350" class="fx-wire fx-wire-b"/>
+      <circle r="4.5" class="fx-packet"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+      <circle r="4.5" class="fx-packet"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+      <circle r="4.5" class="fx-packet fx-packet-b"><animateMotion dur="3s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p3"/></animateMotion></circle>
+
+      <g class="fx-node" transform="translate(40 50)"><rect width="140" height="80"/><text x="16" y="34">FLIGHT CTRL</text><text x="16" y="58" class="sm">Betaflight · MSP</text></g>
+      <g class="fx-node fx-node-core" transform="translate(190 175)"><rect width="140" height="90"/><text x="16" y="38">ARMREC</text><text x="16" y="62" class="sm">ESP32 bridge</text><circle cx="118" cy="22" r="5" class="fx-led"/></g>
+      <g class="fx-node" transform="translate(340 290)"><rect width="140" height="80"/><text x="16" y="34">CAMERA</text><text x="16" y="58" class="sm">DJI · GoPro · BLE</text></g>
+      <g class="fx-node" transform="translate(40 320)"><rect width="140" height="70"/><text x="16" y="32">GOGGLES</text><text x="16" y="54" class="sm">OSD overlay</text></g>
+    </svg>
+    <div class="fx-hud">
+      <div class="fx-hud-bar"><i></i><i></i><i></i><span>GOGGLES · OSD</span></div>
+      <div class="fx-hud-body">
+        <span class="rec"><b></b>REC <em class="tick">00:00</em></span>
+        <span>4K · 60</span><span>BAT 87%</span><span>SD 128G</span>
+        <span class="ok">ARMED</span>
+      </div>
     </div>
   </div>
 </section>
+
+<script>
+  const el = document.querySelector<HTMLElement>(".tick");
+  if (el) {
+    let s = 0;
+    setInterval(() => {
+      s = (s + 1) % 3600;
+      el.textContent = `${String((s / 60) | 0).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+    }, 1000);
+  }
+</script>

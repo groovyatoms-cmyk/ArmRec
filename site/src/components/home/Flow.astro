@@ -1,0 +1,28 @@
+---
+import { getLangFromUrl, useTranslations, useData } from "../../i18n";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const d = useData(lang);
+const steps = d<{ tag: string; name: string; detail: string }[]>("flow.steps");
+---
+
+<section class="fx-section" id="how">
+  <header class="fx-sec-head">
+    <span class="fx-kicker">01</span>
+    <h2>{t("flow.title")}</h2>
+    <p>{t("flow.subtitle")}</p>
+  </header>
+  <ol class="fx-flow">
+    {
+      steps.map((s, i) => (
+        <li class="fx-panel">
+          <span class="fx-flow-n">{String(i + 1).padStart(2, "0")}</span>
+          <span class="fx-tag">{s.tag}</span>
+          <h3>{s.name}</h3>
+          <p>{s.detail}</p>
+        </li>
+      ))
+    }
+  </ol>
+</section>

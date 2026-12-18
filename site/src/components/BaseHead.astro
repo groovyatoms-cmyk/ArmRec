@@ -17,8 +17,8 @@ interface Props {
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const { title, description, image = "/og.webp", lang = "en" } = Astro.props;
 
-const normalizedPath = Astro.url.pathname.replace(/^\/(en|es|fr|uk)(?=\/|$)/, "");
-const locales = ["en", "es", "fr", "uk"];
+const normalizedPath = Astro.url.pathname.replace(/^\/(en|es|fr|uk|de|pt|it|ja|zh|ru|hi|bn)(?=\/|$)/, "");
+const locales = ["en", "es", "fr", "uk", "de", "pt", "it", "ja", "zh", "ru", "hi", "bn"];
 const altHref = (code: string) =>
   new URL(`/${code}${normalizedPath === "" ? "/" : normalizedPath}`, Astro.site)
     .href;
@@ -26,8 +26,8 @@ const altHref = (code: string) =>
 const siteURL = new URL("/", Astro.site).href;
 const publisher = {
   "@type": "Organization",
-  name: "YarosFPV",
-  url: "https://yarosfpv.com",
+  name: "Soumitro Haldar",
+  url: "https://www.manmadecinematics.com",
 };
 
 const jsonLd = {
@@ -132,7 +132,7 @@ const jsonLd = {
 <meta property="og:site_name" content={SITE_TITLE} />
 <meta
   property="og:locale"
-  content={lang === "es" ? "es_ES" : lang === "fr" ? "fr_FR" : lang === "uk" ? "uk_UA" : "en_US"}
+  content={({"es": "es_ES", "fr": "fr_FR", "uk": "uk_UA", "de": "de_DE", "pt": "pt_BR", "it": "it_IT", "ja": "ja_JP", "zh": "zh_CN", "ru": "ru_RU", "hi": "hi_IN", "bn": "bn_BD"} as Record<string, string>)[lang] ?? "en_US"}
 />
 
 <meta property="twitter:card" content="summary_large_image" />

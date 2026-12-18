@@ -1,0 +1,120 @@
+{
+  "site": {
+    "titleSuffix": "OSD e controllo action cam con Betaflight (DJI, GoPro)",
+    "description": "Firmware ESP32-S3 / ESP32-C3 che collega Betaflight alle camere DJI Osmo, DJI Action e GoPro - stato della camera live sull'OSD FPV, switch della radio per registrazione, foto e modalità.",
+    "docsTitleSuffix": "Documentazione ArmRec"
+  },
+  "nav": {
+    "home": "Home",
+    "flasher": "Flash",
+    "configure": "Configura",
+    "docs": "Docs",
+    "links": "Link",
+    "toggleMenu": "Apri/chiudi menu"
+  },
+  "hero": {
+    "by": "di",
+    "eyebrow": "Ponte Betaflight ⇄ DJI / GoPro",
+    "line1": "Arma.",
+    "line2": "Registra.",
+    "line3": "Vola.",
+    "slogan": "La tua camera parla con i tuoi occhiali. La tua radio parla con la tua camera.",
+    "subtitle": "Un piccolo ponte ESP32 tra Betaflight e la tua camera DJI o GoPro. Vedi lo stato della camera in tempo reale negli occhiali e comanda registrazione, foto e cambio modalità dagli switch della radio.",
+    "flash": "Flasha ArmRec",
+    "docs": "Esplora la documentazione",
+    "source": "Vedi su GitHub"
+  },
+  "flow": {
+    "title": "Come vola",
+    "subtitle": "Una piccola scheda tra flight controller e camera.",
+    "steps": [
+      {
+        "tag": "MSP",
+        "name": "Ascolta Betaflight",
+        "detail": "ArmRec legge lo stato di armamento e gli switch AUX dal flight controller via MSP."
+      },
+      {
+        "tag": "BLE",
+        "name": "Parla con la camera",
+        "detail": "Si collega alla tua DJI o GoPro via Bluetooth e invia comandi di registrazione, foto e modalità."
+      },
+      {
+        "tag": "OSD",
+        "name": "Disegna negli occhiali",
+        "detail": "Stato di registrazione, batteria, spazio sulla scheda e timer compaiono live sull'OSD."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Guardalo in azione",
+    "subtitle": "Riprese reali dal banco e dagli occhiali",
+    "items": [
+      {
+        "label": "Arma per registrare",
+        "caption": "La registrazione parte nel momento in cui armi, senza altri tasti."
+      },
+      {
+        "label": "OSD negli occhiali",
+        "caption": "Stato della camera live proprio dove stai guardando."
+      },
+      {
+        "label": "Interfaccia web",
+        "caption": "Configura tutto da una pulita interfaccia nel browser."
+      }
+    ]
+  },
+  "compat": {
+    "title": "Funziona con la tua camera",
+    "subtitle": "Tre backend wireless, un solo ponte."
+  },
+  "requirements": {
+    "title": "Il tuo kit di volo",
+    "subtitle": "Tre elementi e sei in aria",
+    "items": [
+      {
+        "name": "Una delle due schede",
+        "detail": "Waveshare ESP32-S3-Zero (4 MB flash, 2 MB PSRAM, USB nativo) oppure ESP32-C3 Super Mini (4 MB flash, USB-Serial/JTAG)."
+      },
+      {
+        "name": "Betaflight 2025.12 o successivo",
+        "detail": "Flight controller con Betaflight 25.12+. Comunica col ponte via MSP; gli elementi OSD mostrano lo stato della camera."
+      },
+      {
+        "name": "Una action cam supportata",
+        "detail": "Una DJI Osmo / Action o una GoPro HERO9 o successiva. Vedi la lista di compatibilità sopra."
+      }
+    ]
+  },
+  "flash": {
+    "pageTitle": "Flasher",
+    "heading": "Flasher web",
+    "subtitle": "Flasha la tua scheda ArmRec direttamente dal browser."
+  },
+  "cta": {
+    "title": "Pronto al decollo?",
+    "body": "Flasha il firmware dal browser in pochi clic. Nessuna app, nessun driver."
+  },
+  "footer": {
+    "tagline": "Firmware open source per piloti FPV."
+  },
+  "notFound": {
+    "pageTitle": "404 - Segnale perso",
+    "heading": "Questa pagina è uscita dal raggio d'azione",
+    "message": "La pagina che cerchi non è mai esistita o è stata cancellata tra un ciak e l'altro. Torniamo in linea di volo.",
+    "home": "Torna alla home",
+    "docs": "Leggi la documentazione"
+  },
+  "docs": {
+    "sidebar": "Documentazione",
+    "menuButton": "Docs",
+    "previous": "Precedente",
+    "next": "Successivo"
+  },
+  "admonition": {
+    "note": "Nota",
+    "info": "Info",
+    "tip": "Suggerimento",
+    "warning": "Attenzione",
+    "danger": "Pericolo"
+  }
+}

@@ -10,7 +10,7 @@ import cloudflare from '@astrojs/cloudflare';
 import remarkLocalizeDocLinks from './src/lib/remark-localize-doc-links.mjs';
 
 export default defineConfig({
-  site: 'https://shutterbridge.yarosfpv.com',
+  site: 'https://www.manmadecinematics.com',
   compressHTML: true,
   session: false,
 
@@ -23,7 +23,7 @@ export default defineConfig({
     sitemap({
       i18n: {
         defaultLocale: 'en',
-        locales: { en: 'en', es: 'es', fr: 'fr', uk: 'uk' },
+        locales: { en: 'en', es: 'es', fr: 'fr', uk: 'uk', de: 'de', pt: 'pt', it: 'it', ja: 'ja', zh: 'zh', ru: 'ru', hi: 'hi', bn: 'bn' },
       },
     }),
     mdx(),
@@ -31,7 +31,7 @@ export default defineConfig({
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'es', 'fr', 'uk'],
+    locales: ['en', 'es', 'fr', 'uk', 'de', 'pt', 'it', 'ja', 'zh', 'ru', 'hi', 'bn'],
     routing: {
       prefixDefaultLocale: true,
     },
