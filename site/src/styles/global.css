@@ -392,3 +392,7 @@ a.fx-btn-ghost { color: rgb(var(--color-text)); border: 1px solid rgba(var(--glo
 
 /* Poppins for display text and nav/buttons */
 .fx-display, .fx-footer-word, .fx-btn, .fx-flow-n { font-family: "Poppins", "Roboto", system-ui, sans-serif; }
+
+.fx-footer-links { max-width: 1240px; margin: 0 auto 1.2rem; display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; justify-content: center; font-size: .9rem; }
+.fx-footer-links a { color: rgb(var(--color-text-muted)); text-decoration: none; border-bottom: 1px solid rgba(var(--glow-a), .3); padding-bottom: 2px; transition: color .2s, border-color .2s; }
+.fx-footer-links a:hover { color: rgb(var(--glow-a)); border-color: rgb(var(--glow-a)); }

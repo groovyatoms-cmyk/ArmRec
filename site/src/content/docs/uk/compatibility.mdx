@@ -7,7 +7,7 @@ order: 5
 import CameraMatrix from "../../../components/CameraMatrix.astro";
 import HardwareTable from "../../../components/HardwareTable.astro";
 import Admonition from "../../../components/docs/Admonition.astro";
-import { GITHUB_URL } from "../../../consts";
+import { REPORT_URLS } from "../../../consts";
 
 ArmRec сумісний з трьома родинами екшн-камер по Bluetooth LE. Підтримка
 відрізняється залежно від бекенда:
@@ -23,7 +23,7 @@ ArmRec сумісний з трьома родинами екшн-камер п�
 
 <Admonition type="tip" title="Спробував зі своєю камерою? Розкажи нам">
   Звіти будують цю таблицю - навіть "просто працює" корисно. Поділись результатом
-  через <a href={`${GITHUB_URL}/issues/new?template=camera_report.yml`}>звіт про
+  через <a href={REPORT_URLS.camera}>звіт про
   сумісність камери</a>. Вкажи модель, обраний бекенд, версію
   прошивки і все, що не спрацювало.
 </Admonition>

@@ -7,6 +7,16 @@ export const SITE_DESCRIPTION =
   "ESP32-S3 / ESP32-C3 firmware linking Betaflight to DJI Osmo, DJI Action and GoPro cameras - live camera status on your FPV OSD, RC switches mapped to record, photo and mode.";
 
 export const GITHUB_URL = "https://github.com/groovyatoms-cmyk/ArmRec";
+
+const issue = (label: string, title: string, body: string) =>
+  `${GITHUB_URL}/issues/new?labels=${label}&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+
+/** Prefilled GitHub issue links (no dependency on .github issue templates). */
+export const REPORT_URLS = {
+  bug: issue("bug", "[Bug] ", "**What happened?**\n\n**What did you expect?**\n\n**Steps to reproduce**\n1. \n\n**Board** (ESP32-S3 / ESP32-C3):\n**Firmware version:**\n**Camera model:**\n**Betaflight version:**\n"),
+  feature: issue("enhancement", "[Feature] ", "**What would you like to see?**\n\n**Why would it help?**\n"),
+  camera: issue("camera-report", "[Camera] ", "**Camera model:**\n**Backend selected:**\n**Firmware version:**\n**Board:**\n\n**What works:**\n\n**What doesn't:**\n"),
+};
 export const YOUTUBE_URL = "https://youtube.com/@manmadecinematics";
 
 export interface BoardMeta {

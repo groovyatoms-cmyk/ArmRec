@@ -274,6 +274,9 @@
     "body": "Flash the firmware from your browser in a couple of clicks. No app, no drivers."
   },
   "footer": {
-    "tagline": "Open-source firmware for FPV pilots."
+    "tagline": "Open-source firmware for FPV pilots.",
+    "bug": "Report a bug",
+    "feature": "Request a feature",
+    "camera": "Camera compatibility report"
   }
 }

@@ -6,12 +6,12 @@ or simply reporting how ArmRec behaves with your camera.
 ## Ways to help
 
 - **Report a camera.** Tried ArmRec with a camera? Tell us how it went via
-  the [camera compatibility report](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?template=camera_report.yml)
+  the [camera compatibility report](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?labels=camera-report&title=%5BCamera%5D%20)
   issue. This is genuinely useful even when everything works - it's how the
   compatibility table grows.
-- **Report a bug** with the [bug report](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?template=bug_report.yml)
+- **Report a bug** with the [bug report](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?labels=bug&title=%5BBug%5D%20)
   template.
-- **Suggest a feature** with the [feature request](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?template=feature_request.yml)
+- **Suggest a feature** with the [feature request](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?labels=enhancement&title=%5BFeature%5D%20)
   template.
 - **Improve the docs or code** with a pull request (see below).
 

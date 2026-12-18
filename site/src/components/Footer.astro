@@ -1,6 +1,6 @@
 ---
 import Socials from "./Socials.astro";
-import { AUTHOR } from "../consts";
+import { AUTHOR, REPORT_URLS } from "../consts";
 import { getLangFromUrl, useTranslations } from "../i18n";
 
 const year = new Date().getFullYear();
@@ -9,6 +9,11 @@ const t = useTranslations(getLangFromUrl(Astro.url));
 
 <footer class="fx-footer">
   <div class="fx-footer-word" aria-hidden="true">ArmRec</div>
+  <nav class="fx-footer-links" aria-label="Feedback">
+    <a href={REPORT_URLS.bug} target="_blank" rel="noopener">{t("footer.bug")}</a>
+    <a href={REPORT_URLS.feature} target="_blank" rel="noopener">{t("footer.feature")}</a>
+    <a href={REPORT_URLS.camera} target="_blank" rel="noopener">{t("footer.camera")}</a>
+  </nav>
   <div class="fx-footer-row">
     <span>&copy; {year} {AUTHOR} · {t("footer.tagline")}</span>
     <Socials />
