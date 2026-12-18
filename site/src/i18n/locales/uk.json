@@ -2,7 +2,7 @@
   "site": {
     "titleSuffix": "OSD та керування екшн-камерою для Betaflight (DJI, GoPro)",
     "description": "Прошивка для ESP32-S3 / ESP32-C3, що з'єднує Betaflight з камерами DJI Osmo, DJI Action і GoPro - статус камери в реальному часі на твоєму FPV OSD, перемикачі апаратури призначені на запис, фото та зміну режиму.",
-    "docsTitleSuffix": "Документація ShutterBridge"
+    "docsTitleSuffix": "Документація ArmRec"
   },
   "nav": {
     "home": "Головна",
@@ -108,23 +108,23 @@
   },
   "configure": {
     "pageTitle": "Конфігуратор",
-    "heading": "Конфігуратор ShutterBridge",
-    "subtitle": "Налаштуйте ShutterBridge прямо з цієї сторінки через USB-кабель, без Wi-Fi.",
-    "frameTitle": "Налаштування ShutterBridge",
+    "heading": "Конфігуратор ArmRec",
+    "subtitle": "Налаштуйте ArmRec прямо з цієї сторінки через USB-кабель, без Wi-Fi.",
+    "frameTitle": "Налаштування ArmRec",
     "unsupportedTitle": "Налаштування через USB недоступне в цьому браузері",
     "unsupportedBody": "Відкрийте цю сторінку в Chrome, Edge або іншому браузері на основі Chromium на комп'ютері. Firefox, Safari та мобільні браузери не можуть підключитися до моста через USB, але його можна налаштувати з його власної сторінки Wi-Fi."
   },
   "flash": {
     "pageTitle": "Прошивач",
     "heading": "Веб-прошивач",
-    "subtitle": "Проший плату ShutterBridge прямо з браузера.",
+    "subtitle": "Проший плату ArmRec прямо з браузера.",
     "warnTitle": "Перед прошивкою",
     "warnOnlyStrong": "Прошивай лише підтримувану плату.",
     "warnOnlyRest": "Прошивач визначає твою плату автоматично і пропонує лише прошивку, зроблену для неї. Прошивка непідтримуваної плати не спрацює і може залишити її потребуючою ручного відновлення.",
     "warnReplaceStrong": "Прошивка замінює firmware,",
     "warnReplaceRest": "що вже є на платі.",
     "infoBefore": "Вперше на цій платі? Після прошивки підключись до точки доступу Wi-Fi",
-    "infoWifiName": "ShutterBridge",
+    "infoWifiName": "ArmRec",
     "infoMiddle": "щоб завершити налаштування. Пароль -",
     "infoAfter": ".",
     "infoUsbBefore": " Зручніше кабелем? ",
@@ -133,7 +133,7 @@
     "ui": {
       "unsupportedTitle": "Web Serial тут недоступний",
       "unsupportedBody": "Відкрий цю сторінку в Chrome, Edge або іншому Chromium-браузері на комп'ютері. Firefox, Safari і мобільні браузери не можуть прошивати.",
-      "titleIdle": "Прошити ShutterBridge",
+      "titleIdle": "Прошити ArmRec",
       "titleDone": "Успішно прошито",
       "titleError": "Прошивка не вдалася",
       "introIdle": "Встановлює прошивку прямо з браузера через USB. Без застосунків і драйверів. Підключи плату, щоб визначити її автоматично.",
@@ -208,7 +208,7 @@
       {
         "label": "Config Wi-Fi",
         "pattern": "Постійний",
-        "meaning": "Пристрій підключений до Wi-Fi ShutterBridge"
+        "meaning": "Пристрій підключений до Wi-Fi ArmRec"
       },
       {
         "label": "Режим моста",
@@ -235,7 +235,7 @@
       {
         "label": "Config Wi-Fi",
         "pattern": "Подвійний спалах",
-        "meaning": "Пристрій підключений до Wi-Fi ShutterBridge"
+        "meaning": "Пристрій підключений до Wi-Fi ArmRec"
       },
       {
         "label": "Режим моста",

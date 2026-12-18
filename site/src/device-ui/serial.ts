@@ -206,7 +206,7 @@
           show(
             "No answer",
             "This board doesn't support setup over USB yet. Install the latest " +
-              `ShutterBridge firmware with the <a href="${flashUrl}" target="_top">web flasher</a>, then try again.`,
+              `ArmRec firmware with the <a href="${flashUrl}" target="_top">web flasher</a>, then try again.`,
             "Try again",
           );
         return false;

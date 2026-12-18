@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the ShutterBridge firmware + LittleFS image and copy the flashable
+# Build the ArmRec firmware + LittleFS image and copy the flashable
 # parts into the website's public/firmware/<env>/ folder (served by esp-web-tools
 # in dev - see site/public/firmware/manifest.dev.json, which has one entry per board).
 #

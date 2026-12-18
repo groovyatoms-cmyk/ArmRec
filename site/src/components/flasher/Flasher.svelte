@@ -94,8 +94,8 @@
   };
 
   // Factory-default access point
-  const AP_SSID = "ShutterBridge";
-  const AP_PASS = "shutterbridge";
+  const AP_SSID = "ArmRec";
+  const AP_PASS = "armrec";
 
   const wifiEscape = (v: string) => v.replace(/([\\;,:"])/g, "\\$1");
   const wifiQr = renderSVG(

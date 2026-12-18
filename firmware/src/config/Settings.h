@@ -30,8 +30,8 @@ struct Settings {
     uint8_t opMode = (uint8_t)OpMode::RecordOnArm;
 
     // --- Wi-Fi config AP ---
-    char    apSsid[32]        = "ShutterBridge";
-    char    apPass[32]        = "shutterbridge";
+    char    apSsid[32]        = "ArmRec";
+    char    apPass[32]        = "armrec";
     uint8_t webuiDisarmedOnly = 1;
 
     // BLE transmit power: 0 = low, 1 = medium, 2 = high (max)

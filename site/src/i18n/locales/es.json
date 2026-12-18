@@ -2,7 +2,7 @@
   "site": {
     "titleSuffix": "OSD y control de cámara de acción para Betaflight (DJI, GoPro)",
     "description": "Firmware para ESP32-S3 / ESP32-C3 que conecta Betaflight con cámaras DJI Osmo, DJI Action y GoPro - estado de la cámara en tiempo real en tu OSD de FPV, con interruptores de radio asignados a grabar, foto y modo.",
-    "docsTitleSuffix": "Documentación de ShutterBridge"
+    "docsTitleSuffix": "Documentación de ArmRec"
   },
   "nav": {
     "home": "Inicio",
@@ -108,23 +108,23 @@
   },
   "configure": {
     "pageTitle": "Configurador",
-    "heading": "Configurador de ShutterBridge",
-    "subtitle": "Configura tu ShutterBridge desde esta página con un cable USB, sin Wi-Fi.",
-    "frameTitle": "Ajustes de ShutterBridge",
+    "heading": "Configurador de ArmRec",
+    "subtitle": "Configura tu ArmRec desde esta página con un cable USB, sin Wi-Fi.",
+    "frameTitle": "Ajustes de ArmRec",
     "unsupportedTitle": "La configuración por USB no está disponible en este navegador",
     "unsupportedBody": "Abre esta página en Chrome, Edge u otro navegador Chromium de escritorio. Firefox, Safari y los navegadores móviles no pueden conectar con el puente por USB, pero puedes configurarlo desde su propia página Wi-Fi."
   },
   "flash": {
     "pageTitle": "Instalador",
     "heading": "Instalador web",
-    "subtitle": "Instala el firmware de ShutterBridge en tu placa directamente desde tu navegador.",
+    "subtitle": "Instala el firmware de ArmRec en tu placa directamente desde tu navegador.",
     "warnTitle": "Antes de instalar",
     "warnOnlyStrong": "Instala solo en una placa compatible.",
     "warnOnlyRest": "El instalador detecta tu placa automáticamente y solo ofrece el firmware hecho para ella. Instalarlo en una placa no compatible no funcionará y podría dejarla necesitando una recuperación manual.",
     "warnReplaceStrong": "La instalación reemplaza el firmware",
     "warnReplaceRest": "que ya tiene la placa.",
     "infoBefore": "¿Primera vez con esta placa? Después de instalar, conéctate al punto de acceso Wi-Fi",
-    "infoWifiName": "ShutterBridge",
+    "infoWifiName": "ArmRec",
     "infoMiddle": "para terminar la configuración. La contraseña es",
     "infoAfter": ".",
     "infoUsbBefore": " ¿Prefieres un cable? ",
@@ -133,7 +133,7 @@
     "ui": {
       "unsupportedTitle": "Web Serial no está disponible aquí",
       "unsupportedBody": "Abre esta página en Chrome, Edge u otro navegador Chromium de escritorio. Firefox, Safari y los navegadores móviles no pueden instalar firmware.",
-      "titleIdle": "Instalar ShutterBridge",
+      "titleIdle": "Instalar ArmRec",
       "titleDone": "Instalado correctamente",
       "titleError": "La instalación falló",
       "introIdle": "Instala el firmware directamente desde tu navegador por USB. Sin aplicaciones ni controladores. Conecta tu placa para detectarla automáticamente.",
@@ -208,7 +208,7 @@
       {
         "label": "Config Wi-Fi",
         "pattern": "Fijo",
-        "meaning": "Hay un dispositivo conectado al Wi-Fi de ShutterBridge"
+        "meaning": "Hay un dispositivo conectado al Wi-Fi de ArmRec"
       },
       {
         "label": "Modo puente",
@@ -235,7 +235,7 @@
       {
         "label": "Config Wi-Fi",
         "pattern": "Doble destello",
-        "meaning": "Hay un dispositivo conectado al Wi-Fi de ShutterBridge"
+        "meaning": "Hay un dispositivo conectado al Wi-Fi de ArmRec"
       },
       {
         "label": "Modo puente",

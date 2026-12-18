@@ -61,7 +61,7 @@ DjiOsmoCamera::DjiOsmoCamera(const char* macAddress, const char* namePrefix)
 }
 
 bool DjiOsmoCamera::begin() {
-    NimBLEDevice::init("ShutterBridge");
+    NimBLEDevice::init("ArmRec");
     applyBleTxPower();
     cb_ = new ClientCB(this);
     if (g_settings.autoWake)

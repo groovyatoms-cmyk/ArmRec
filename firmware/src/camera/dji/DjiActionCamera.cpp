@@ -67,7 +67,7 @@ DjiActionCamera::DjiActionCamera(const char* macAddress) : mac_(macAddress ? mac
 }
 
 bool DjiActionCamera::begin() {
-    NimBLEDevice::init("ShutterBridge");
+    NimBLEDevice::init("ArmRec");
     applyBleTxPower();
     cb_ = new ClientCB(this);
     if (g_settings.autoWake)

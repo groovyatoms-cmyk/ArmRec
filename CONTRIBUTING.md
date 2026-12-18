@@ -1,23 +1,23 @@
-# Contributing to ShutterBridge
+# Contributing to ArmRec
 
 Thanks for your interest - contributions are welcome, whether that's code, docs,
-or simply reporting how ShutterBridge behaves with your camera.
+or simply reporting how ArmRec behaves with your camera.
 
 ## Ways to help
 
-- **Report a camera.** Tried ShutterBridge with a camera? Tell us how it went via
-  the [camera compatibility report](https://github.com/YLabs-FPV/ShutterBridge/issues/new?template=camera_report.yml)
+- **Report a camera.** Tried ArmRec with a camera? Tell us how it went via
+  the [camera compatibility report](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?template=camera_report.yml)
   issue. This is genuinely useful even when everything works - it's how the
   compatibility table grows.
-- **Report a bug** with the [bug report](https://github.com/YLabs-FPV/ShutterBridge/issues/new?template=bug_report.yml)
+- **Report a bug** with the [bug report](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?template=bug_report.yml)
   template.
-- **Suggest a feature** with the [feature request](https://github.com/YLabs-FPV/ShutterBridge/issues/new?template=feature_request.yml)
+- **Suggest a feature** with the [feature request](https://github.com/groovyatoms-cmyk/ArmRec/issues/new?template=feature_request.yml)
   template.
 - **Improve the docs or code** with a pull request (see below).
 
 ## The golden rule: test on real hardware
 
-ShutterBridge drives real cameras on real aircraft, and some limitations only show
+ArmRec drives real cameras on real aircraft, and some limitations only show
 up on the bench. **Any change to firmware behaviour must be tested on real
 hardware before it's merged.** In your pull request, say which board and camera you
 tested on and what you verified.

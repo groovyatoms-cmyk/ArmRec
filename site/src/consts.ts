@@ -1,13 +1,13 @@
-export const SITE_TITLE = "ShutterBridge";
-export const AUTHOR = "YarosFPV";
+export const SITE_TITLE = "ArmRec";
+export const AUTHOR = "Soumitro Haldar";
 
 // English fallback description. Per-locale copy lives in src/i18n/locales/*.json
 // (site.description) and is what the pages actually render.
 export const SITE_DESCRIPTION =
   "ESP32-S3 / ESP32-C3 firmware linking Betaflight to DJI Osmo, DJI Action and GoPro cameras - live camera status on your FPV OSD, RC switches mapped to record, photo and mode.";
 
-export const GITHUB_URL = "https://github.com/YLabs-FPV/ShutterBridge";
-export const YOUTUBE_URL = "https://youtube.com/@yarosfpv";
+export const GITHUB_URL = "https://github.com/groovyatoms-cmyk/ArmRec";
+export const YOUTUBE_URL = "https://youtube.com/@manmadecinematics";
 
 export interface BoardMeta {
   name: string;

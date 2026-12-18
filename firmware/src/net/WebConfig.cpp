@@ -31,7 +31,7 @@ namespace {
         if (colon >= 0)
             host.remove(colon);
         return host.isEmpty() || host == kApIp.toString() ||
-               host.equalsIgnoreCase("shutterbridge.local");
+               host.equalsIgnoreCase("armrec.local");
     }
 
     class HttpArgs : public ApiArgs {
@@ -118,7 +118,7 @@ void WebConfig::startAp() {
     begin();
     server_.begin();
     dns_.start(53, "*", WiFi.softAPIP());
-    if (MDNS.begin("shutterbridge")) {  // -> http://shutterbridge.local
+    if (MDNS.begin("armrec")) {  // -> http://armrec.local
         MDNS.addService("http", "tcp", 80);
     }
     apUp_      = true;
@@ -126,7 +126,7 @@ void WebConfig::startAp() {
     // Give Wi-Fi radio priority while the user is on the config page - a competing BLE
     // connect/scan otherwise starves the AP and the UI takes ~15 s per request
     esp_coex_preference_set(ESP_COEX_PREFER_WIFI);
-    Serial.printf("[web] AP up: SSID \"%s\"  http://%s/  http://shutterbridge.local/\n", s_.apSsid,
+    Serial.printf("[web] AP up: SSID \"%s\"  http://%s/  http://armrec.local/\n", s_.apSsid,
                   WiFi.softAPIP().toString().c_str());
 }
 

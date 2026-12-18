@@ -88,7 +88,7 @@ void setup() {
     Serial.setRxBufferSize(2048);
     Serial.begin(CONSOLE_BAUD);
     delay(300);
-    Serial.println("\nShutterBridge starting");
+    Serial.println("\nArmRec starting");
 
     g_settings.load();
     Serial.printf("[cfg] v=%u opMode=%u disarmedOnly=%u ssid=\"%s\"\n", g_settings.version,

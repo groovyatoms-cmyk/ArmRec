@@ -2,7 +2,7 @@
   "site": {
     "titleSuffix": "OSD et contrôle de caméra d'action pour Betaflight (DJI, GoPro)",
     "description": "Firmware ESP32-S3 / ESP32-C3 qui relie Betaflight aux caméras DJI Osmo, DJI Action et GoPro - état de la caméra en direct sur votre OSD FPV, interrupteurs RC associés à l'enregistrement, à la photo et au mode.",
-    "docsTitleSuffix": "Documentation ShutterBridge"
+    "docsTitleSuffix": "Documentation ArmRec"
   },
   "nav": {
     "home": "Accueil",
@@ -108,23 +108,23 @@
   },
   "configure": {
     "pageTitle": "Configurateur",
-    "heading": "Configurateur ShutterBridge",
-    "subtitle": "Configurez votre ShutterBridge depuis cette page avec un câble USB, sans Wi-Fi.",
-    "frameTitle": "Réglages ShutterBridge",
+    "heading": "Configurateur ArmRec",
+    "subtitle": "Configurez votre ArmRec depuis cette page avec un câble USB, sans Wi-Fi.",
+    "frameTitle": "Réglages ArmRec",
     "unsupportedTitle": "La configuration USB n'est pas disponible dans ce navigateur",
     "unsupportedBody": "Ouvrez cette page dans Chrome, Edge ou un autre navigateur Chromium sur ordinateur. Firefox, Safari et les navigateurs mobiles ne peuvent pas accéder au pont en USB, mais vous pouvez toujours le configurer depuis sa propre page Wi-Fi."
   },
   "flash": {
     "pageTitle": "Flasheur",
     "heading": "Flasheur web",
-    "subtitle": "Flashez votre carte ShutterBridge directement depuis votre navigateur.",
+    "subtitle": "Flashez votre carte ArmRec directement depuis votre navigateur.",
     "warnTitle": "Avant de flasher",
     "warnOnlyStrong": "Ne flashez qu'une carte prise en charge.",
     "warnOnlyRest": "Le flasheur détecte votre carte automatiquement et ne propose que le firmware conçu pour elle. Flasher une carte non prise en charge ne fonctionnera pas et peut nécessiter une récupération manuelle.",
     "warnReplaceStrong": "Le flashage remplace le firmware",
     "warnReplaceRest": "déjà présent sur la carte.",
     "infoBefore": "Première fois sur cette carte ? Après le flashage, connectez-vous au point d'accès Wi-Fi",
-    "infoWifiName": "ShutterBridge",
+    "infoWifiName": "ArmRec",
     "infoMiddle": "pour terminer la configuration. Le mot de passe est",
     "infoAfter": ".",
     "infoUsbBefore": " Vous préférez un câble ? ",
@@ -133,7 +133,7 @@
     "ui": {
       "unsupportedTitle": "Web Serial n'est pas disponible ici",
       "unsupportedBody": "Ouvrez cette page dans Chrome, Edge ou un autre navigateur Chromium sur ordinateur. Firefox, Safari et les navigateurs mobiles ne peuvent pas flasher.",
-      "titleIdle": "Flasher ShutterBridge",
+      "titleIdle": "Flasher ArmRec",
       "titleDone": "Flashage réussi",
       "titleError": "Échec du flashage",
       "introIdle": "Installe le firmware directement depuis votre navigateur en USB. Pas d'application, pas de pilotes. Branchez votre carte pour la détecter automatiquement.",
@@ -208,7 +208,7 @@
       {
         "label": "Wi-Fi de config",
         "pattern": "Fixe",
-        "meaning": "Un appareil est connecté au Wi-Fi ShutterBridge"
+        "meaning": "Un appareil est connecté au Wi-Fi ArmRec"
       },
       {
         "label": "Mode pont",
@@ -235,7 +235,7 @@
       {
         "label": "Wi-Fi de config",
         "pattern": "Double flash",
-        "meaning": "Un appareil est connecté au Wi-Fi ShutterBridge"
+        "meaning": "Un appareil est connecté au Wi-Fi ArmRec"
       },
       {
         "label": "Mode pont",

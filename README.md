@@ -1,23 +1,23 @@
 <div align="center">
 
-<img src="site/public/favicon.svg" alt="ShutterBridge" width="96" height="96" />
+<img src="site/public/favicon.svg" alt="ArmRec" width="96" height="96" />
 
-# ShutterBridge
+# ArmRec
 
-**Your camera, on the OSD. Your switches, on the shutter.**
+**Arm your quad. Your camera follows.**
 
 ESP32 firmware that links your flight controller and action camera - camera
 status drawn straight on your goggles, and RC switches mapped to record, photo
 and mode.
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-2563eb.svg?style=flat-square)](LICENSE)
-[![Board](https://img.shields.io/badge/board-ESP32--S3%20%2F%20ESP32--C3-e7352c?style=flat-square&logo=espressif&logoColor=white)](https://shutterbridge.yarosfpv.com/docs/hardware)
+[![Board](https://img.shields.io/badge/board-ESP32--S3%20%2F%20ESP32--C3-e7352c?style=flat-square&logo=espressif&logoColor=white)](https://www.manmadecinematics.com/docs/hardware)
 [![Betaflight](https://img.shields.io/badge/Betaflight-2025.12%2B-32c766?style=flat-square)](https://betaflight.com)
 [![Built with PlatformIO](https://img.shields.io/badge/built%20with-PlatformIO-f5822a?style=flat-square&logo=platformio&logoColor=white)](https://platformio.org)
 
-[**⚡ Flash it now**](https://shutterbridge.yarosfpv.com/flash) &nbsp;·&nbsp;
-[**📖 Documentation**](https://shutterbridge.yarosfpv.com/docs) &nbsp;·&nbsp;
-[**🌐 Website**](https://shutterbridge.yarosfpv.com)
+[**⚡ Flash it now**](https://www.manmadecinematics.com/flash) &nbsp;·&nbsp;
+[**📖 Documentation**](https://www.manmadecinematics.com/docs) &nbsp;·&nbsp;
+[**🌐 Website**](https://www.manmadecinematics.com)
 
 </div>
 
@@ -25,7 +25,7 @@ and mode.
 
 ## What it does
 
-ShutterBridge runs on a small ESP32-S3 or ESP32-C3 board wired to your flight controller. It
+ArmRec runs on a small ESP32-S3 or ESP32-C3 board wired to your flight controller. It
 talks to your action camera over Bluetooth LE and to Betaflight over MSP, so you
 get two things in flight:
 
@@ -42,11 +42,11 @@ Wi-Fi access point and open it in a browser. No app, no drivers.
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="https://github.com/user-attachments/assets/2451cfb0-8ea8-4793-b39c-9ace35b6bbc9" alt="Arm to record" width="100%" />
+      <img src="site/public/gallery/ui-light.webp" alt="Arm to record" width="100%" />
       <br /><sub><b>Arm to record</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://github.com/user-attachments/assets/c90c3407-f401-44a4-91d5-208f4ecc4e10" alt="OSD in the goggles" width="100%" />
+      <img src="site/public/gallery/ui-dark.webp" alt="OSD in the goggles" width="100%" />
       <br /><sub><b>OSD in the goggles</b></sub>
     </td>
     <td align="center" width="33%">
@@ -89,11 +89,11 @@ _❓ = supported by the backend but not yet verified on hardware._
 The easiest path is the browser-based flasher - no toolchain required:
 
 1. Plug the board into a data-capable USB-C port.
-2. Open the [**web flasher**](https://shutterbridge.yarosfpv.com/flash) in Chrome or Edge, click **Connect** and pick the board's serial port when prompted.
+2. Open the [**web flasher**](https://www.manmadecinematics.com/flash) in Chrome or Edge, click **Connect** and pick the board's serial port when prompted.
 3. It detects the board automatically; click **Install** and wait for it to finish.
-4. Re-plug the board, connect to the `ShutterBridge` Wi-Fi access point (password `shutterbridge`), and open `http://10.0.0.1` to finish setup.
+4. Re-plug the board, connect to the `ArmRec` Wi-Fi access point (password `armrec`), and open `http://10.0.0.1` to finish setup.
 
-See the [full documentation](https://shutterbridge.yarosfpv.com/docs) for wiring, Betaflight OSD setup and per-camera notes.
+See the [full documentation](https://www.manmadecinematics.com/docs) for wiring, Betaflight OSD setup and per-camera notes.
 
 ## Building from source
 
@@ -127,7 +127,7 @@ and how to submit changes.
 
 ## License
 
-ShutterBridge is free software, licensed under the **GNU General Public License
+ArmRec is free software, licensed under the **GNU General Public License
 v3.0 or later**. See [`LICENSE`](LICENSE) for the full text.
 
-Copyright © 2026 YarosFPV
+Copyright © 2026 Soumitro Haldar
